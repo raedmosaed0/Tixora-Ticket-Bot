@@ -1,7 +1,7 @@
 """Process-level configuration loaded from environment variables / .env.
 
 Per-server settings (log channel, support roles, ...) live in the database and
-are managed with the /config slash commands.
+are managed with the /ticket and /ticket-settings slash commands.
 """
 
 from __future__ import annotations
