@@ -1,0 +1,41 @@
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Database & Private Data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Ticket Transcripts
+transcripts/
+*.html
+
+# Python Cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+logs/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating System
+.DS_Store
+Thumbs.db
