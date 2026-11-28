@@ -1,78 +1,69 @@
- <p align="center">
-  <img src="assets/Tixora%20Banner.png" width="80%" alt="Tixora Banner">
+ 
+<p align="center">
+  <img src="assets/Tixora%20Banner.png" width="100%" alt="Tixora Banner">
 </p>
 
 <h1 align="center">Tixora</h1>
 
 <p align="center">
-  <strong>Discord Ticket & Support Bot</strong>
+  A powerful and customizable Discord ticket & support bot built with Python.
 </p>
 
 <p align="center">
-  A modern and reliable ticket management system built to simplify support operations and improve Discord communities.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Discord.py-2.x-5865F2?style=for-the-badge&logo=discord&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/discord.py-2.x-5865F2?style=for-the-badge&logo=discord&logoColor=white">
   <img src="https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
 </p>
 
 <p align="center">
-  <a href="#features">Features</a> •
-  <a href="#commands">Commands</a> •
-  <a href="#installation">Installation</a> •
-  <a href="#configuration">Configuration</a> •
-  <a href="#project-structure">Project Structure</a>
+  <b>Organize Support. Manage Tickets. Deliver Better Experiences.</b>
 </p>
 
 ---
 
 ## Overview
 
-**Tixora** is a Discord ticket and support bot built with Python and discord.py.
+**Tixora** is a Discord ticket management bot designed to simplify server support and improve communication between members and staff.
 
-It provides an organized support experience, allowing server members to submit requests through private tickets while giving staff the tools they need to manage conversations efficiently.
-
-With configurable ticket settings, staff controls, transcript generation, and persistent storage, Tixora helps communities maintain a structured and professional support system.
+It provides an organized ticket system with configurable support roles, interactive controls, ticket transcripts, and persistent data storage.
 
 ## Features
 
 ### Ticket Management
-- Private ticket creation.
-- Multiple ticket categories.
-- Interactive ticket panel.
+- Interactive ticket creation panel.
+- Private ticket channels.
+- Configurable ticket categories.
 - Ticket claiming and management.
 - Close and reopen tickets.
-- Add or remove ticket members.
+- Add or remove members from tickets.
 - Controlled ticket deletion.
 
-### Staff & Permissions
-- Configurable support roles.
-- Permission-based ticket actions.
-- Staff access management.
-- Restricted administrative commands.
+### Staff Management
+- Multiple configurable support roles.
+- Role-based ticket permissions.
+- Staff ticket management controls.
+- Organized support workflow.
 
 ### Transcripts & Logging
-- HTML ticket transcript generation.
-- Ticket event logging.
-- Persistent ticket records.
-- Organized support history.
+- Generate HTML ticket transcripts.
+- Preserve ticket conversation records.
+- Track ticket events and actions.
+- Store ticket data using SQLite.
 
-### Reliability & Security
-- SQLite database integration.
-- Persistent interactive components.
-- Ticket creation rate limiting.
+### Performance & Reliability
+- Persistent ticket data.
+- Interactive Discord UI components.
+- Built-in rate limiting.
 - Input validation.
-- Error handling.
-- Environment-based configuration.
+- Centralized error handling.
+- Configurable logging.
 
 ## Commands
 
-| Command | Description | Access |
-|---|---|---|
-| `/ticket setup` | Configure the ticket system for your server. | Administrators |
-| `/ticket panel` | Display the ticket panel for server members. | Based on bot permissions |
+| Command | Description |
+|:--|:--|
+| `/ticket setup` | Configure the ticket system for your server. |
+| `/ticket panel` | Display the ticket panel for server members. |
 
 ## Preview
 
@@ -81,15 +72,15 @@ With configurable ticket settings, staff controls, transcript generation, and pe
 </p>
 
 <p align="center">
-  <em>A clean and organized support experience for Discord communities.</em>
+  <i>Ticket management made simple.</i>
 </p>
 
-<!-- Add screenshots of your ticket panel and ticket interface here. -->
+<!-- Add your bot screenshots here -->
 
 ## Tech Stack
 
 | Technology | Purpose |
-|---|---|
+|:--|:--|
 | Python | Core programming language |
 | discord.py | Discord API integration |
 | SQLite | Database management |
@@ -139,12 +130,6 @@ Tixora-Ticket-Bot/
 └── requirements.txt
 ```
 
-## Requirements
-
-- Python 3.10 or newer.
-- A Discord application and bot token.
-- Git.
-
 ## Installation
 
 ### 1. Clone the Repository
@@ -162,7 +147,7 @@ pip install -r requirements.txt
 
 ### 3. Configure Environment Variables
 
-Create a `.env` file in the root directory using `.env.example` as a template.
+Create a `.env` file in the root directory:
 
 ```env
 DISCORD_TOKEN=your-discord-bot-token-here
@@ -175,17 +160,7 @@ TRANSCRIPT_DIR=data/transcripts
 LOG_LEVEL=INFO
 ```
 
-Replace the placeholder with your actual Discord bot token.
-
-**Never share or upload your `.env` file.**
-
-### 4. Configure Your Discord Bot
-
-Create a bot application through the [Discord Developer Portal](https://discord.com/developers/applications).
-
-Configure the required bot permissions and invite it to your server.
-
-### 5. Run Tixora
+### 4. Run the Bot
 
 ```bash
 python main.py
@@ -193,49 +168,39 @@ python main.py
 
 ## Configuration
 
-Tixora uses environment variables for its runtime configuration.
+Tixora uses environment variables to manage its configuration.
 
 | Variable | Description |
-|---|---|
+|:--|:--|
 | `DISCORD_TOKEN` | Your Discord bot token. |
 | `DEV_GUILD_ID` | Optional development server ID. |
-| `DATABASE_PATH` | SQLite database file path. |
-| `TRANSCRIPT_DIR` | Directory used for ticket transcripts. |
-| `LOG_LEVEL` | Logging verbosity level. |
-
-## Security
-
-- Keep your Discord bot token private.
-- Never commit `.env` or other secret files.
-- Do not upload private databases or ticket transcripts.
-- Use `.env.example` as a safe configuration template.
-- Grant the bot only the permissions it needs.
-
-## Contributing
-
-Contributions, suggestions, and bug reports are welcome.
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Make your changes.
-4. Submit a Pull Request.
-
-## License
-
-No license has been specified for this project yet.
+| `DATABASE_PATH` | SQLite database location. |
+| `TRANSCRIPT_DIR` | Ticket transcript storage directory. |
+| `LOG_LEVEL` | Logging level. |
 
 ---
 
-<p align="center">
-  <img src="assets/Logo.png" width="65" alt="Tixora Logo">
+## Developer
+
+<p align="left">
+  <a href="https://raed-mosaed.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Developed%20By-Raed%20Mosaed-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Developed By Raed Mosaed">
+  </a>
 </p>
 
-<h3 align="center">Tixora</h3>
-
-<p align="center">
-  <strong>Better Support. Better Communities.</strong>
+<p align="left">
+  Developer & Creator of Tixora
+  <br>
+  <a href="https://raed-mosaed.vercel.app/">Portfolio</a>
 </p>
 
-<p align="center">
-  Built with Python and discord.py.
+---
+
+## Copyright
+
+<p align="left">
+  <b>© 2026 Raed Mosaed. All Rights Reserved.</b>
 </p>
+
+This project is proprietary. Unauthorized copying, modification, distribution, or reuse of this project's source code is prohibited without prior written permission from the copyright owner.
+
