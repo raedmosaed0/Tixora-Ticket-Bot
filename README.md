@@ -1,212 +1,241 @@
-# 🎫 Tixora
+ <p align="center">
+  <img src="assets/Tixora%20Banner.png" width="80%" alt="Tixora Banner">
+</p>
 
-A clean, reliable Discord ticket and support bot built with **Python**, **discord.py 2.x** and **SQLite**.
+<h1 align="center">Tixora</h1>
+
+<p align="center">
+  <strong>Discord Ticket & Support Bot</strong>
+</p>
+
+<p align="center">
+  A modern and reliable ticket management system built to simplify support operations and improve Discord communities.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Discord.py-2.x-5865F2?style=for-the-badge&logo=discord&logoColor=white">
+  <img src="https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
+</p>
+
+<p align="center">
+  <a href="#features">Features</a> •
+  <a href="#commands">Commands</a> •
+  <a href="#installation">Installation</a> •
+  <a href="#configuration">Configuration</a> •
+  <a href="#project-structure">Project Structure</a>
+</p>
+
+---
+
+## Overview
+
+**Tixora** is a Discord ticket and support bot built with Python and discord.py.
+
+It provides an organized support experience, allowing server members to submit requests through private tickets while giving staff the tools they need to manage conversations efficiently.
+
+With configurable ticket settings, staff controls, transcript generation, and persistent storage, Tixora helps communities maintain a structured and professional support system.
 
 ## Features
 
-- Image ticket panel with one button per category: 💬 General Support, 🛠️ Technical Support, 💳 Billing, 📩 Other
-- Modal form (subject and description) with input validation
-- Private ticket channels with configurable support roles
-- One open ticket per user, enforced by the database
-- Claim, Close, Reopen and Delete buttons
-- Add and remove members
-- HTML transcripts generated on close (and again before deletion)
-- Dedicated log channel
-- Slash command configuration
-- Persistent buttons and data across restarts
+### Ticket Management
+- Private ticket creation.
+- Multiple ticket categories.
+- Interactive ticket panel.
+- Ticket claiming and management.
+- Close and reopen tickets.
+- Add or remove ticket members.
+- Controlled ticket deletion.
+
+### Staff & Permissions
+- Configurable support roles.
+- Permission-based ticket actions.
+- Staff access management.
+- Restricted administrative commands.
+
+### Transcripts & Logging
+- HTML ticket transcript generation.
+- Ticket event logging.
+- Persistent ticket records.
+- Organized support history.
+
+### Reliability & Security
+- SQLite database integration.
+- Persistent interactive components.
+- Ticket creation rate limiting.
+- Input validation.
+- Error handling.
+- Environment-based configuration.
+
+## Commands
+
+| Command | Description | Access |
+|---|---|---|
+| `/ticket setup` | Configure the ticket system for your server. | Administrators |
+| `/ticket panel` | Display the ticket panel for server members. | Based on bot permissions |
+
+## Preview
+
+<p align="center">
+  <img src="assets/Tixora%20Logo.png" width="180" alt="Tixora Logo">
+</p>
+
+<p align="center">
+  <em>A clean and organized support experience for Discord communities.</em>
+</p>
+
+<!-- Add screenshots of your ticket panel and ticket interface here. -->
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| discord.py | Discord API integration |
+| SQLite | Database management |
+| HTML | Ticket transcript generation |
+| python-dotenv | Environment configuration |
+
+## Project Structure
+
+```text
+Tixora-Ticket-Bot/
+│
+├── assets/
+│   ├── Logo.png
+│   ├── Tixora Banner.png
+│   └── Tixora Logo.png
+│
+├── tixora/
+│   ├── cogs/
+│   │   ├── __init__.py
+│   │   ├── configuration.py
+│   │   ├── events.py
+│   │   └── tickets.py
+│   │
+│   ├── tickets/
+│   │   ├── __init__.py
+│   │   ├── modals.py
+│   │   ├── service.py
+│   │   └── views.py
+│   │
+│   ├── __init__.py
+│   ├── bot.py
+│   ├── branding.py
+│   ├── config.py
+│   ├── database.py
+│   ├── embeds.py
+│   ├── errors.py
+│   ├── permissions.py
+│   ├── ratelimit.py
+│   ├── responses.py
+│   ├── transcript.py
+│   └── validation.py
+│
+├── .env.example
+├── .gitignore
+├── README.md
+├── main.py
+└── requirements.txt
+```
 
 ## Requirements
 
-- Python **3.10** or newer
-- A Discord server where you have **Manage Server**
+- Python 3.10 or newer.
+- A Discord application and bot token.
+- Git.
 
-## 1. Create the Discord application
+## Installation
 
-1. Open the [Discord Developer Portal](https://discord.com/developers/applications) and click **New Application**. Name it `Tixora`.
-2. Go to **Bot**, click **Reset Token** and copy the token. Treat it like a password.
-3. On the same page, enable these **Privileged Gateway Intents**:
-   - **Server Members Intent**
-   - **Message Content Intent** (needed for transcripts)
-4. Invite the bot with this URL, replacing `YOUR_APPLICATION_ID` (found under **General Information**):
-
-```
-https://discord.com/oauth2/authorize?client_id=YOUR_APPLICATION_ID&scope=bot+applications.commands&permissions=378225675344
-```
-
-The permissions requested are: View Channels, Send Messages, Embed Links, Attach Files, Read Message History, Add Reactions, Manage Channels, Manage Roles (needed to set channel permissions), Create Public Threads, Create Private Threads and Send Messages in Threads. The thread permissions are required so Tixora can *deny* them to ticket members. Administrator is not needed.
-
-## 2. Install
+### 1. Clone the Repository
 
 ```bash
-cd tixora
-python -m venv .venv
+git clone https://github.com/YOUR_USERNAME/Tixora-Ticket-Bot.git
+cd Tixora-Ticket-Bot
+```
 
-# Windows (PowerShell)
-.venv\Scripts\Activate.ps1
-# macOS / Linux
-source .venv/bin/activate
+### 2. Install Dependencies
 
+```bash
 pip install -r requirements.txt
 ```
 
-## 3. Configure
+### 3. Configure Environment Variables
 
-```bash
-# Windows
-copy .env.example .env
-# macOS / Linux
-cp .env.example .env
+Create a `.env` file in the root directory using `.env.example` as a template.
+
+```env
+DISCORD_TOKEN=your-discord-bot-token-here
+
+DEV_GUILD_ID=
+
+DATABASE_PATH=data/tixora.db
+TRANSCRIPT_DIR=data/transcripts
+
+LOG_LEVEL=INFO
 ```
 
-| Variable | Required | Description |
-|---|---|---|
-| `DISCORD_TOKEN` | Yes | Your bot token |
-| `DEV_GUILD_ID` | No | Server ID; commands sync there instantly. Leave empty for global commands |
-| `DATABASE_PATH` | No | Default `data/tixora.db` |
-| `TRANSCRIPT_DIR` | No | Default `data/transcripts` |
-| `LOG_LEVEL` | No | Default `INFO` |
+Replace the placeholder with your actual Discord bot token.
 
-To copy a server ID, enable **Developer Mode** (User Settings > Advanced), then right-click the server.
+**Never share or upload your `.env` file.**
 
-> If you use `DEV_GUILD_ID` and later switch to global commands, Discord may show each command twice in that server, because the old server-only copies remain registered.
+### 4. Configure Your Discord Bot
 
-## 4. Run
+Create a bot application through the [Discord Developer Portal](https://discord.com/developers/applications).
+
+Configure the required bot permissions and invite it to your server.
+
+### 5. Run Tixora
 
 ```bash
 python main.py
 ```
 
-## 5. Set up your server
+## Configuration
 
-1. Create a **private** text channel for logs, for example `#ticket-logs`, and make sure Tixora can view and post in it.
-2. Create a support role, for example `@Support`.
-3. Run:
+Tixora uses environment variables for its runtime configuration.
 
-```
-/ticket setup log_channel:#ticket-logs support_role:@Support
-```
-
-A hidden **Tixora Tickets** category is created unless you pick one with `ticket_category`.
-
-4. Publish the panel:
-
-```
-/ticket panel image:<upload your image> channel:#support
-```
-
-To have support roles pinged in new tickets, turn on **Allow anyone to @mention this role** in the role's settings.
-
-## Commands
-
-### Administrators (Manage Server)
-
-| Command | Description |
+| Variable | Description |
 |---|---|
-| `/config add-role` | Add a support role (up to 10) |
-| `/config remove-role` | Remove a support role |
-| `/config view` | Show settings and detect problems |
+| `DISCORD_TOKEN` | Your Discord bot token. |
+| `DEV_GUILD_ID` | Optional development server ID. |
+| `DATABASE_PATH` | SQLite database file path. |
+| `TRANSCRIPT_DIR` | Directory used for ticket transcripts. |
+| `LOG_LEVEL` | Logging verbosity level. |
 
-### Ticket commands (`add`, `remove`, `close` and `reopen` are used inside a ticket)
+## Security
 
-| Command | Who | Description |
-|---|---|---|
-| `/ticket setup` | Manage Server | Set the log channel, a support role and the ticket category. Run again to change any of them |
-| `/ticket panel` | Manage Server | Publish the ticket panel (your image with the category buttons) |
-| `/ticket add` | Staff | Give a member access (up to 20) |
-| `/ticket remove` | Staff | Revoke an added member |
-| `/ticket close` | Owner or staff | Close with an optional reason |
-| `/ticket reopen` | Owner or staff | Reopen a closed ticket |
+- Keep your Discord bot token private.
+- Never commit `.env` or other secret files.
+- Do not upload private databases or ticket transcripts.
+- Use `.env.example` as a safe configuration template.
+- Grant the bot only the permissions it needs.
 
-**Staff** means anyone with a support role, Manage Server or Administrator.
+## Contributing
 
-## Ticket lifecycle
+Contributions, suggestions, and bug reports are welcome.
 
-| Action | Button | Who | Result |
-|---|---|---|---|
-| Open | Panel category | Anyone | Private channel is created |
-| Claim | 🙋 Claim | Staff (not the owner) | Staff member is shown as the handler. Admins can take over |
-| Close | 🔒 Close | Owner or staff | Members become read-only; transcript goes to the log channel |
-| Reopen | 🔓 Reopen | Owner or staff | Members can write again |
-| Delete | 🗑️ Delete | Staff, closed tickets only | Confirmation, final transcript, channel removed |
+1. Fork the repository.
+2. Create a feature branch.
+3. Make your changes.
+4. Submit a Pull Request.
 
-Closed tickets do not count toward the one-ticket limit. A ticket cannot be reopened while its owner has another open ticket.
+## License
 
-## Transcripts
+No license has been specified for this project yet.
 
-- Self-contained HTML files containing messages, embeds and attachment links. All content is escaped and scripts are blocked.
-- Posted to the log channel and also kept in `data/transcripts/`.
-- Images and attachments are **linked, not embedded**. Discord's attachment links expire, and files disappear with deleted messages or channels, so save anything important separately.
-- If a file is too large to upload, the log entry names the local copy.
-- Transcripts contain private conversations. Restrict access to the log channel and the `data/` folder, and delete old files according to your privacy policy.
+---
 
-## Restarts and recovery
+<p align="center">
+  <img src="assets/Logo.png" width="65" alt="Tixora Logo">
+</p>
 
-All settings and tickets are stored in SQLite, and the buttons use fixed IDs, so old messages keep working after a restart. On startup Tixora also:
+<h3 align="center">Tixora</h3>
 
-- marks tickets whose channels were deleted while it was offline, and
-- finishes or discards tickets that were interrupted during creation.
+<p align="center">
+  <strong>Better Support. Better Communities.</strong>
+</p>
 
-If the bot stops in the middle of closing a ticket, press **Close** again to get the Reopen and Delete buttons.
-
-**Backups:** stop the bot, then copy the whole `data/` folder.
-
-Run only **one instance** of Tixora per database.
-
-## Project structure
-
-```
-tixora/
-├── main.py                    # Entry point
-├── requirements.txt
-├── .env.example
-├── .gitignore
-├── README.md
-├── tests/
-│   ├── __init__.py
-│   └── test_core.py           # Offline tests
-└── tixora/
-    ├── __init__.py
-    ├── bot.py                 # Bot client, persistent views, command sync
-    ├── config.py              # Environment configuration
-    ├── branding.py            # Colors, categories, limits
-    ├── database.py            # SQLite database manager
-    ├── transcript.py          # HTML transcript generator
-    ├── permissions.py         # Permission checks and overwrites
-    ├── embeds.py              # Embed designs
-    ├── responses.py           # Replies and error handling
-    ├── validation.py          # Input validation
-    ├── errors.py              # Application exceptions
-    ├── cogs/
-    │   ├── __init__.py
-    │   ├── configuration.py   # /config roles and view
-    │   ├── tickets.py         # /ticket commands
-    │   └── events.py          # Event handlers
-    └── tickets/
-        ├── __init__.py
-        ├── service.py         # Ticket system logic
-        ├── views.py           # Buttons (persistent views)
-        └── modals.py          # Forms
-```
-
-## Customising
-
-Edit `tixora/branding.py` to change colors, category names, emojis and limits. Discord allows up to 5 buttons in a row and 25 per message. Do not change a category **key** once tickets exist.
-
-## Tests
-
-```bash
-python -m unittest discover -s tests -v
-```
-
-These cover the database, validation and transcript rendering. They do not connect to Discord.
-
-## Troubleshooting
-
-| Problem | Fix |
-|---|---|
-| `DISCORD_TOKEN is not set` | Create `.env` from `.env.example` |
-| Privileged intents error | Enable both intents in the Developer Portal |
-| Commands do not appear | Restart your Discord app, set `DEV_GUILD_ID`, and check the `applications.commands` scope |
-| "Missing server permissions" | Re-invite with the URL above or grant the listed permissions to Tixora's role |
-| "Discord blocked that action" | Check category and channel permission overrides. If the server requires 2FA for moderation, the bot owner's account needs 2FA enabled |
-| "Ticket category is full" | Discord allows 50 channels per category; delete closed tickets |
+<p align="center">
+  Built with Python and discord.py.
+</p>
