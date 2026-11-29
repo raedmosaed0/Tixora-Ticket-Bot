@@ -64,6 +64,8 @@ With built-in ticket controls, HTML transcripts, and persistent data storage, Ti
 
 ## Tech Stack
 
+<img src="https://skillicons.dev/icons?i=python,sqlite,html,git,github" alt="Technology Stack">
+
 | Technology | Purpose |
 |:--|:--|
 | Python | Core programming language |
