@@ -1,5 +1,4 @@
- 
-<p align="center">
+ <p align="center">
   <img src="assets/Tixora%20Banner.png" width="100%" alt="Tixora Banner">
 </p>
 
@@ -65,18 +64,6 @@ It provides an organized ticket system with configurable support roles, interact
 | `/ticket setup` | Configure the ticket system for your server. |
 | `/ticket panel` | Display the ticket panel for server members. |
 
-## Preview
-
-<p align="center">
-  <img src="assets/Tixora%20Logo.png" width="180" alt="Tixora Logo">
-</p>
-
-<p align="center">
-  <i>Ticket management made simple.</i>
-</p>
-
-<!-- Add your bot screenshots here -->
-
 ## Tech Stack
 
 | Technology | Purpose |
@@ -125,6 +112,7 @@ Tixora-Ticket-Bot/
 │
 ├── .env.example
 ├── .gitignore
+├── LICENSE
 ├── README.md
 ├── main.py
 └── requirements.txt
@@ -160,6 +148,9 @@ TRANSCRIPT_DIR=data/transcripts
 LOG_LEVEL=INFO
 ```
 
+> [!IMPORTANT]
+> Make sure your Discord bot token is configured and the bot has the required permissions before running it.
+
 ### 4. Run the Bot
 
 ```bash
@@ -183,18 +174,21 @@ Tixora uses environment variables to manage its configuration.
 ## Developer
 
 <p align="left">
-  <a href="https://raed-mosaed.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Developed%20By-Raed%20Mosaed-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Developed By Raed Mosaed">
-  </a>
-</p>
-
-<p align="left">
-  Developer & Creator of Tixora
+  <b>Developed By Raed Mosaed</b>
   <br>
-  <a href="https://raed-mosaed.vercel.app/">Portfolio</a>
+  Developer & Creator of Tixora
 </p>
 
 ---
+
+## License
+
+This project is distributed under a proprietary license. All rights are reserved by the copyright owner.
+
+> [!WARNING]
+> Unauthorized copying, modification, redistribution, or reuse of this project's source code is prohibited without prior written permission. The Tixora name, logo, branding, and visual identity may not be reused or represented as part of modified or redistributed versions.
+
+See the [LICENSE](LICENSE) file for the full license terms.
 
 ## Copyright
 
@@ -203,4 +197,3 @@ Tixora uses environment variables to manage its configuration.
 </p>
 
 This project is proprietary. Unauthorized copying, modification, distribution, or reuse of this project's source code is prohibited without prior written permission from the copyright owner.
-
