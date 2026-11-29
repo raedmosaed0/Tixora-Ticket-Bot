@@ -149,7 +149,7 @@ LOG_LEVEL=INFO
 ```
 
 > [!IMPORTANT]
-> Make sure your Discord bot token is configured and the bot has the required permissions before running it.
+> Before running Tixora, make sure your Discord bot token is correctly configured in the environment variables, all required dependencies are installed, and the bot has the necessary permissions and intents enabled in the Discord Developer Portal to create and manage tickets properly.
 
 ### 4. Run the Bot
 
