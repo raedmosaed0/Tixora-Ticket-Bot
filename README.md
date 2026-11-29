@@ -121,7 +121,7 @@ Tixora-Ticket-Bot/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Tixora-Ticket-Bot.git
+git clone https://github.com/raedmosaed0/Tixora-Ticket-Bot.git
 cd Tixora-Ticket-Bot
 ```
 
