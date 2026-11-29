@@ -169,7 +169,7 @@ Tixora uses environment variables to manage its configuration.
 | `TRANSCRIPT_DIR` | Ticket transcript storage directory. |
 | `LOG_LEVEL` | Logging level. |
 
----
+[![animated-line](https://github.com/readme-SVG/animated-line/blob/main/STORAGE/line-svg-7903E9.svg)](https://github.com/readme-SVG/animated-line)
 
 ## Developer
 
