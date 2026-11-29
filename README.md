@@ -14,7 +14,7 @@ A modern Discord ticket management bot designed for seamless support and efficie
   <img src="https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
 </p>
 
----
+[![animated-line](https://github.com/readme-SVG/animated-line/blob/main/STORAGE/line-svg-7903E9.svg)](https://github.com/readme-SVG/animated-line)
 
 ## Overview
 
