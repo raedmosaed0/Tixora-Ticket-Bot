@@ -5,7 +5,7 @@
 <h1 align="center">Tixora | Discord Ticket Bot</h1>
 
 <p align="center">
-A modern Discord ticket management bot designed for seamless support and efficient ticket handling.
+  A modern Discord ticket management bot designed for seamless support and efficient ticket handling.
 </p>
 
 <p align="center">
