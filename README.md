@@ -2,10 +2,10 @@
   <img src="assets/Tixora%20Banner.png" width="100%" alt="Tixora Banner">
 </p>
 
-<h1 align="center">Tixora</h1>
+<h1 align="center">Tixora | Discord Ticket Bot</h1>
 
 <p align="center">
-  A powerful and customizable Discord ticket & support bot built with Python.
+A modern Discord ticket management bot designed for seamless support and efficient ticket handling.
 </p>
 
 <p align="center">
@@ -14,17 +14,15 @@
   <img src="https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
 </p>
 
-<p align="center">
-  <b>Organize Support. Manage Tickets. Deliver Better Experiences.</b>
-</p>
-
 ---
 
 ## Overview
 
-**Tixora** is a Discord ticket management bot designed to simplify server support and improve communication between members and staff.
+**Tixora** is a Discord ticket management bot designed to make server support easier and more organized.
 
-It provides an organized ticket system with configurable support roles, interactive controls, ticket transcripts, and persistent data storage.
+It provides an interactive ticket system where members can contact staff through private channels, while administrators can manage support roles, ticket categories, and staff permissions.
+
+With built-in ticket controls, HTML transcripts, and persistent data storage, Tixora offers a simple and reliable support experience for Discord communities.
 
 ## Features
 
@@ -174,12 +172,10 @@ Tixora uses environment variables to manage its configuration.
 ## Developer
 
 <p align="left">
-  <b>Developed By Raed Mosaed</b>
-  <br>
-  Developer & Creator of Tixora
+  <a href="https://raed-mosaed.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Developed%20By-Raed%20Mosaed-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Developed By Raed Mosaed">
+  </a>
 </p>
-
----
 
 ## License
 
